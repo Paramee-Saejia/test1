@@ -1,5 +1,4 @@
-def greet():
-    print("Hello, World!")
-    print("Welcome to my program.")
+def greet(name):
+    print("Hello,", name)
 
-greet()
+greet("Paramee")
